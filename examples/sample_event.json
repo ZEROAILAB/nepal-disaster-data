@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "event_id": "example-not-real-001",
+  "hazard_type": "flood",
+  "event_status": "illustrative",
+  "occurred_at": "2026-01-01T08:00:00+05:45",
+  "recorded_at": "2026-01-01T10:00:00+05:45",
+  "location": {
+    "province": "Example Province",
+    "district": "Example District",
+    "municipality": "Example Municipality",
+    "precision": "unknown",
+    "latitude": null,
+    "longitude": null
+  },
+  "sources": [
+    {
+      "source_id": "example-source",
+      "publisher": "Example Publisher",
+      "title": "Synthetic example reference",
+      "url": "https://example.org/example",
+      "accessed_at": "2026-01-02T00:00:00Z",
+      "source_type": "other"
+    }
+  ],
+  "impacts": []
+}

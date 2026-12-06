@@ -1,0 +1,33 @@
+{
+  "catalogue_version": "1.0",
+  "catalogue_note": "A discovery catalogue, not a claim that all listed data are openly licensed or redistributable.",
+  "sources": [
+    {
+      "source_id": "bipad-api",
+      "publisher": "National Disaster Risk Reduction and Management Authority (NDRRMA), Government of Nepal",
+      "title": "BIPAD Portal API documentation",
+      "url": "https://bipadportal.gov.np/api/",
+      "access_method": "public_api_documentation",
+      "license_status": "not_verified",
+      "reuse_note": "API documentation is publicly reachable. Confirm data licensing, attribution requirements, access controls and current API terms before redistribution."
+    },
+    {
+      "source_id": "ndrrma",
+      "publisher": "National Disaster Risk Reduction and Management Authority (NDRRMA), Government of Nepal",
+      "title": "NDRRMA official website",
+      "url": "https://ndrrma.gov.np/en",
+      "access_method": "public_website",
+      "license_status": "not_verified",
+      "reuse_note": "Institutional and portal discovery source. Do not assume content is openly licensed."
+    },
+    {
+      "source_id": "dhm-data-request",
+      "publisher": "Department of Hydrology and Meteorology (DHM), Government of Nepal",
+      "title": "DHM data request service",
+      "url": "https://dhm.gov.np/request-data",
+      "access_method": "request_required",
+      "license_status": "not_verified",
+      "reuse_note": "The department provides a request route for meteorological and hydrological observations. Check the terms supplied for each dataset."
+    }
+  ]
+}
