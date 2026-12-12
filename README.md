@@ -103,6 +103,8 @@ Before collecting or republishing data, verify:
 
 ## Limitations
 
+See [event schema and evidence model](docs/event-schema-and-evidence.md) for field semantics, source traceability, and the distinction between schema validation and event verification.
+
 The validator checks structure and selected consistency rules. It does not independently verify whether an event occurred, whether a source is truthful, whether coordinates are geographically correct, or whether an impact estimate is accurate.
 
 This software must not be used as the sole basis for emergency response or public safety decisions.
